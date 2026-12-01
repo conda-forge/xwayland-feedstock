@@ -12,7 +12,7 @@ source:
   sha256: 7311b4bcda22cfc19cb99680eb1c35cfc1ea885981310639f0429fe2948c122e
 
 build:
-  number: 0
+  number: 1
   skip:
     - not linux
   script: build.sh

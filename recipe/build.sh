@@ -17,7 +17,6 @@ export PKG_CONFIG_PATH_FOR_BUILD="${BUILD_PREFIX}/lib/pkgconfig:${BUILD_PREFIX}/
 #   glx          needs dri.pc / dri_interface.h, which no conda-forge package
 #                ships since modern mesa dropped them. X11 clients under
 #                Xwayland therefore fall back to software GL.
-#   secure-rpc   would need libtirpc; SUN-DES-1 auth is useless for Xwayland
 #   xdmcp        Xwayland is not an XDMCP display
 #   xwayland_ei  libei is not packaged on conda-forge
 #
@@ -30,7 +29,6 @@ meson setup builddir \
   -Dglamor=true \
   -Ddri3=true \
   -Dglx=false \
-  -Dsecure-rpc=false \
   -Dxdmcp=false \
   -Dxdm-auth-1=false \
   -Dxwayland_ei=false \
